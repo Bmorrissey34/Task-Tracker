@@ -1,0 +1,163 @@
+:root {
+  --accent: #2b6cb0;
+  --accent-hover: #1e4d8b;
+  --danger: #dc3545;
+  --danger-hover: #c82333;
+  --border: #e0e0e0;
+  --shadow: rgba(0, 0, 0, 0.08);
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px var(--shadow);
+}
+
+h1 {
+  margin-top: 0;
+  color: #333;
+  font-size: 2em;
+  margin-bottom: 24px;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.task-form input,
+.task-form select {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 14px;
+  flex: 1;
+  min-width: 150px;
+}
+
+.task-form input:focus,
+.task-form select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(43, 108, 176, 0.1);
+}
+
+.task-form button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.task-form button:hover {
+  background: var(--accent-hover);
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 12px;
+  background: #fff;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.task-item:hover {
+  box-shadow: 0 4px 12px var(--shadow);
+  transform: translateY(-2px);
+}
+
+.task-content {
+  flex: 1;
+}
+
+.task-content strong {
+  font-size: 16px;
+  color: #333;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.task-item .meta {
+  color: #888;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.task-item .description {
+  color: #666;
+  font-size: 14px;
+  margin: 8px 0 0 0;
+}
+
+.task-item .actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.status-select {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  background: #fff;
+  transition: border-color 0.2s;
+}
+
+.status-select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.status-select:hover {
+  border-color: #999;
+}
+
+.task-item .actions button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s;
+  background: var(--accent);
+  color: #fff;
+}
+
+.task-item .actions button:hover {
+  background: var(--accent-hover);
+}
+
+.task-item .actions .delete-btn {
+  background: var(--danger);
+}
+
+.task-item .actions .delete-btn:hover {
+  background: var(--danger-hover);
+}
